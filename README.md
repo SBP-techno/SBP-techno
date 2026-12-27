@@ -1,12 +1,18 @@
-- 👋 Hi, I’m @SBP-techno
-- 👀 I’m interested in ai/ml 
-- 🌱 I’m currently learning dsa for logical foundation
-- 💞️ I’m looking to collaborate on some hands on projects 
-- 📫 How to reach me-- charudattapatil0112@gmail.com
-- 😄 Pronouns: ...he/him
-- ⚡ Fun fact: ...
+### Hi, I'm Soham 👋
 
-<!---
-SBP-techno/SBP-techno is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+Third-year CS/IT student in India, building backend systems and ML projects, and preparing for SDE and ML internships.
+
+### 🔧 What I'm working on
+- **[Multi-Tenant Issue Tracker](https://github.com/SBP-techno/Multi-tenant-Saas-issue-tracker)**: a B2B SaaS backend with tenant isolation using Postgres row-level security, role-based access control, audit logs, cursor pagination, full-text search and optimistic locking
+- Solving DSA problems consistently, to build strong problem-solving foundations
+
+### 🧰 Tech
+- **Backend:** TypeScript, Node.js, Express, PostgreSQL, Prisma, Docker
+- **ML / CV:** Python, YOLOv8 (computer vision internship work on railway inspection)
+- **Tools:** Git, GitHub Actions, Postman
+
+### 🤝 Open to
+Collaborating on hands-on backend or ML projects, and internship opportunities.
+
+### 📫 Reach me
+charudattapatil0112@gmail.com
