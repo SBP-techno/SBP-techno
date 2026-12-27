@@ -7,12 +7,13 @@ Third-year CS/IT student in India, building backend systems and ML projects, and
 - Solving DSA problems consistently, to build strong problem-solving foundations
 
 ### 🧰 Tech
-- **Backend:** TypeScript, Node.js, Express, PostgreSQL, Prisma, Docker
-- **ML / CV:** Python, YOLOv8 (computer vision internship work on railway inspection)
+- **Backend:** TypeScript, Node.js, Express,FastAPI, Docker
+- **Database** PostgreSQL, Prisma,MongoDB,
+- **ML / CV:** Python,Machine Learning, YOLOv8 (computer vision internship work on railway inspection)
 - **Tools:** Git, GitHub Actions, Postman
 
 ### 🤝 Open to
 Collaborating on hands-on backend or ML projects, and internship opportunities.
 
 ### 📫 Reach me
-charudattapatil0112@gmail.com
+patilsoham0112@gmail.com
